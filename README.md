@@ -12,9 +12,9 @@ The project is divided into two main architectural subsystems: a Geometric Figur
 * **Custom STL-Compatible Iterators:** Developed a custom input iterator (`FiguresIterator`) from scratch, overloading essential operators (`++`, `*`, `==`, `!=`).
 
 ### 2. Product Management & Serialization
-* **Class Hierarchies:** Built a scalable product hierarchy inheriting from an `IProduct` interface (e.g., `IndustrialServerRack`, `TV`, `ElectronicParts`).
-* **JSON Parsing:** Integrated the **PicoJson** library to parse complex object states and flags from JSON format.
-* **Enum Reflection:** Utilized the **MagicEnum** library for seamless string-to-enum conversions.
+* **Class Hierarchies & DRY Principle:** Built a scalable product hierarchy using an `IProduct` interface. Implemented an intermediate base class (`BasicProduct`) to centralize common JSON serialization logic and avoid code duplication across derived products (e.g., `IndustrialServerRack`, `TV`).
+* **JSON Parsing:** Integrated the **PicoJson** library within the base class to parse complex object states and flag arrays into JSON format.
+* **Enum Reflection:** Utilized the **MagicEnum** library for seamless string-to-enum conversions during serialization.
 * **Advanced Factory:** Implemented a `ProductFactory` that dynamically constructs complex objects based on JSON configurations and class names.
 
 ## Tech Stack & Tools
