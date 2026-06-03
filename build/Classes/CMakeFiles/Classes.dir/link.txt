@@ -1,0 +1,2 @@
+/bin/ar qc libClasses.a CMakeFiles/Classes.dir/src/PrimitiveFactory.cpp.o CMakeFiles/Classes.dir/src/main.cpp.o
+/bin/ranlib libClasses.a

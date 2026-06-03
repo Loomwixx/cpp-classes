@@ -1,0 +1,86 @@
+[
+{
+  "directory": "/home/akos/PLII/Classes/build/googletest/googlemock",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/googletest/googlemock/include -I/home/akos/PLII/Classes/googletest/googlemock -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=c++23 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock.dir/src/gmock-all.cc.o -c /home/akos/PLII/Classes/googletest/googlemock/src/gmock-all.cc",
+  "file": "/home/akos/PLII/Classes/googletest/googlemock/src/gmock-all.cc",
+  "output": "googletest/googlemock/CMakeFiles/gmock.dir/src/gmock-all.cc.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/googletest/googlemock",
+  "command": "/bin/g++-13  -isystem /home/akos/PLII/Classes/googletest/googlemock/include -isystem /home/akos/PLII/Classes/googletest/googlemock -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=c++23 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gmock_main.dir/src/gmock_main.cc.o -c /home/akos/PLII/Classes/googletest/googlemock/src/gmock_main.cc",
+  "file": "/home/akos/PLII/Classes/googletest/googlemock/src/gmock_main.cc",
+  "output": "googletest/googlemock/CMakeFiles/gmock_main.dir/src/gmock_main.cc.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/googletest/googletest",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/googletest/googletest/include -I/home/akos/PLII/Classes/googletest/googletest -g -std=c++23 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest.dir/src/gtest-all.cc.o -c /home/akos/PLII/Classes/googletest/googletest/src/gtest-all.cc",
+  "file": "/home/akos/PLII/Classes/googletest/googletest/src/gtest-all.cc",
+  "output": "googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/googletest/googletest",
+  "command": "/bin/g++-13  -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=c++23 -Wall -Wshadow -Wno-error=dangling-else -DGTEST_HAS_PTHREAD=1 -fexceptions -Wextra -Wno-unused-parameter -Wno-missing-field-initializers -o CMakeFiles/gtest_main.dir/src/gtest_main.cc.o -c /home/akos/PLII/Classes/googletest/googletest/src/gtest_main.cc",
+  "file": "/home/akos/PLII/Classes/googletest/googletest/src/gtest_main.cc",
+  "output": "googletest/googletest/CMakeFiles/gtest_main.dir/src/gtest_main.cc.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/include -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/Classes.dir/src/PrimitiveFactory.cpp.o -c /home/akos/PLII/Classes/Classes/src/PrimitiveFactory.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/src/PrimitiveFactory.cpp",
+  "output": "Classes/CMakeFiles/Classes.dir/src/PrimitiveFactory.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/include -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/Classes.dir/src/main.cpp.o -c /home/akos/PLII/Classes/Classes/src/main.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/src/main.cpp",
+  "output": "Classes/CMakeFiles/Classes.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/include -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/Classes_Example.dir/src/main.cpp.o -c /home/akos/PLII/Classes/Classes/src/main.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/src/main.cpp",
+  "output": "Classes/CMakeFiles/Classes_Example.dir/src/main.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesEnumClass.dir/test/TestClassesEnumClass.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesEnumClass.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesEnumClass.cpp",
+  "output": "Classes/CMakeFiles/TestClassesEnumClass.dir/test/TestClassesEnumClass.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesInheritance.dir/test/TestClassesInheritance.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesInheritance.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesInheritance.cpp",
+  "output": "Classes/CMakeFiles/TestClassesInheritance.dir/test/TestClassesInheritance.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesInterface.dir/test/TestClassesInterface.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesInterface.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesInterface.cpp",
+  "output": "Classes/CMakeFiles/TestClassesInterface.dir/test/TestClassesInterface.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesIterator.dir/test/TestClassesIterator.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesIterator.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesIterator.cpp",
+  "output": "Classes/CMakeFiles/TestClassesIterator.dir/test/TestClassesIterator.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesPrimitiveFactory.dir/test/TestClassesPrimitiveFactory.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesPrimitiveFactory.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesPrimitiveFactory.cpp",
+  "output": "Classes/CMakeFiles/TestClassesPrimitiveFactory.dir/test/TestClassesPrimitiveFactory.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesProductFactory.dir/test/TestClassesProductFactory.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesProductFactory.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesProductFactory.cpp",
+  "output": "Classes/CMakeFiles/TestClassesProductFactory.dir/test/TestClassesProductFactory.cpp.o"
+},
+{
+  "directory": "/home/akos/PLII/Classes/build/Classes",
+  "command": "/bin/g++-13  -I/home/akos/PLII/Classes/Classes/test -I/home/akos/PLII/Classes/Classes/include -isystem /home/akos/PLII/Classes/googletest/googletest/include -isystem /home/akos/PLII/Classes/googletest/googletest -g -std=gnu++23 -Wall -Werror -Wextra -Wundef -Wunused -Weffc++ -Wshadow -Wformat -Wcomment -Wpedantic -Wnarrowing -Wlogical-op -Wcast-align -Wreturn-type -Winvalid-pch -Wtrampolines -Wuseless-cast -Wunused-macros -Wunused-result -Wold-style-cast -Wredundant-decls -Wduplicated-cond -Wunused-parameter -Wnon-virtual-dtor -Wdouble-promotion -Wformat-overflow=2 -Woverloaded-virtual -Wmissing-attributes -Wduplicated-branches -Wimplicit-fallthrough -Wno-stringop-overflow -Wmissing-declarations -Wmissing-include-dirs -Wmisleading-indentation -Wmissing-format-attribute -Wconversion -Wsign-conversion -Wnull-dereference -o CMakeFiles/TestClassesProducts.dir/test/TestClassesProducts.cpp.o -c /home/akos/PLII/Classes/Classes/test/TestClassesProducts.cpp",
+  "file": "/home/akos/PLII/Classes/Classes/test/TestClassesProducts.cpp",
+  "output": "Classes/CMakeFiles/TestClassesProducts.dir/test/TestClassesProducts.cpp.o"
+}
+]

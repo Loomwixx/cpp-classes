@@ -1,0 +1,356 @@
+{
+	"artifacts" : 
+	[
+		{
+			"path" : "bin/test/Classes/TestClassesProductFactory"
+		}
+	],
+	"backtrace" : 2,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_executable",
+			"add_lab_targets",
+			"target_link_libraries",
+			"add_compile_options",
+			"include",
+			"target_include_directories"
+		],
+		"files" : 
+		[
+			"helpers.cmake",
+			"Classes/CMakeLists.txt",
+			"googletest/googletest/CMakeLists.txt",
+			"CMakeLists.txt"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 12,
+				"parent" : 0
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 74,
+				"parent" : 1
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 76,
+				"parent" : 1
+			},
+			{
+				"file" : 2
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 172,
+				"parent" : 4
+			},
+			{
+				"file" : 3
+			},
+			{
+				"command" : 4,
+				"file" : 3,
+				"line" : 12,
+				"parent" : 6
+			},
+			{
+				"file" : 0,
+				"parent" : 7
+			},
+			{
+				"command" : 3,
+				"file" : 0,
+				"line" : 6,
+				"parent" : 8
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 75,
+				"parent" : 1
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-g -std=gnu++23"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Werror"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wextra"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wundef"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wunused"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Weffc++"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wshadow"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wformat"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wcomment"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wpedantic"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wnarrowing"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wlogical-op"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wcast-align"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wreturn-type"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Winvalid-pch"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wtrampolines"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wuseless-cast"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wunused-macros"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wunused-result"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wold-style-cast"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wredundant-decls"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wduplicated-cond"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wunused-parameter"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wnon-virtual-dtor"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wdouble-promotion"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wformat-overflow=2"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Woverloaded-virtual"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wmissing-attributes"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wduplicated-branches"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wimplicit-fallthrough"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-stringop-overflow"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wmissing-declarations"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wmissing-include-dirs"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wmisleading-indentation"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wmissing-format-attribute"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wconversion"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wsign-conversion"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wnull-dereference"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 10,
+					"path" : "/home/akos/PLII/Classes/Classes/test"
+				},
+				{
+					"backtrace" : 3,
+					"path" : "/home/akos/PLII/Classes/Classes/include"
+				},
+				{
+					"backtrace" : 3,
+					"isSystem" : true,
+					"path" : "/home/akos/PLII/Classes/googletest/googletest/include"
+				},
+				{
+					"backtrace" : 3,
+					"isSystem" : true,
+					"path" : "/home/akos/PLII/Classes/googletest/googletest"
+				}
+			],
+			"language" : "CXX",
+			"languageStandard" : 
+			{
+				"backtraces" : 
+				[
+					3
+				],
+				"standard" : "23"
+			},
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"dependencies" : 
+	[
+		{
+			"backtrace" : 3,
+			"id" : "gtest::@f95b5c00bd49b3b4698d"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "gtest_main::@f95b5c00bd49b3b4698d"
+		},
+		{
+			"backtrace" : 3,
+			"id" : "Classes::@0eebdb20ba582da22bc7"
+		}
+	],
+	"id" : "TestClassesProductFactory::@0eebdb20ba582da22bc7",
+	"link" : 
+	{
+		"commandFragments" : 
+		[
+			{
+				"fragment" : "-g",
+				"role" : "flags"
+			},
+			{
+				"fragment" : "",
+				"role" : "flags"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "../lib/libgtest_main.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 3,
+				"fragment" : "libClasses.a",
+				"role" : "libraries"
+			},
+			{
+				"backtrace" : 5,
+				"fragment" : "../lib/libgtest.a",
+				"role" : "libraries"
+			}
+		],
+		"language" : "CXX"
+	},
+	"name" : "TestClassesProductFactory",
+	"nameOnDisk" : "TestClassesProductFactory",
+	"paths" : 
+	{
+		"build" : "Classes",
+		"source" : "Classes"
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 2,
+			"compileGroupIndex" : 0,
+			"path" : "Classes/test/TestClassesProductFactory.cpp",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "EXECUTABLE"
+}

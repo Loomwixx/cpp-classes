@@ -1,0 +1,1 @@
+/bin/g++-13 -g CMakeFiles/TestClassesEnumClass.dir/test/TestClassesEnumClass.cpp.o -o ../bin/test/Classes/TestClassesEnumClass  ../lib/libgtest_main.a libClasses.a ../lib/libgtest.a 

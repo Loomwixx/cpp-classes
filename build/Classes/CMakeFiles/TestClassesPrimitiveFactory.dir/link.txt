@@ -1,0 +1,1 @@
+/bin/g++-13 -g CMakeFiles/TestClassesPrimitiveFactory.dir/test/TestClassesPrimitiveFactory.cpp.o -o ../bin/test/Classes/TestClassesPrimitiveFactory  ../lib/libgtest_main.a libClasses.a ../lib/libgtest.a 
