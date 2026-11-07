@@ -1,1 +1,0 @@
-/bin/g++-13 -g CMakeFiles/TestClassesInheritance.dir/test/TestClassesInheritance.cpp.o -o ../bin/test/Classes/TestClassesInheritance  ../lib/libgtest_main.a libClasses.a ../lib/libgtest.a 

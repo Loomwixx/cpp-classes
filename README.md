@@ -1,31 +1,28 @@
-# C++ Advanced OOP: Factories, Iterators & JSON Serialization
+# Class hierarchies, factories and JSON
 
-This repository contains a comprehensive C++ project demonstrating advanced Object-Oriented Programming principles, design patterns, and integration with third-party libraries. 
+[![CI](https://github.com/Loomwixx/cpp-classes/actions/workflows/ci.yml/badge.svg)](https://github.com/Loomwixx/cpp-classes/actions/workflows/ci.yml)
 
-The project is divided into two main architectural subsystems: a Geometric Figure Generator and a Product Management System.
+Two small object-oriented systems: geometric figures and a product catalogue that is serialized to and from JSON.
 
-## Core Architecture & Features
+## What's inside
 
-### 1. Geometric Figures System
-* **Interfaces & Polymorphism:** Implemented a base `Figure` interface with pure virtual methods, extended by concrete classes (`Square`, `Rectangle`, `Triangle`).
-* **Factory Pattern:** Designed a `PrimitiveFactory` to instantiate objects dynamically based on `enum class` types.
-* **Custom STL-Compatible Iterators:** Developed a custom input iterator (`FiguresIterator`) from scratch, overloading essential operators (`++`, `*`, `==`, `!=`).
+- Figures: a `Figure` base class with `Square`, `Rectangle` and `Triangle`, created by a `PrimitiveFactory` from an `enum class`
+- `FiguresIterator`: a hand-written input iterator (`++`, `*`, `==`, `!=`)
+- Products: an `IProduct` interface and a `BasicProduct` base class that holds the shared JSON logic, so concrete products (`TV`, `GlassWare`, `IndustrialServerRack` and others) stay short
+- `ProductFactory` builds products from a class name and a JSON config
 
-### 2. Product Management & Serialization
-* **Class Hierarchies & DRY Principle:** Built a scalable product hierarchy using an `IProduct` interface. Implemented an intermediate base class (`BasicProduct`) to centralize common JSON serialization logic and avoid code duplication across derived products (e.g., `IndustrialServerRack`, `TV`).
-* **JSON Parsing:** Integrated the **PicoJson** library within the base class to parse complex object states and flag arrays into JSON format.
-* **Enum Reflection:** Utilized the **MagicEnum** library for seamless string-to-enum conversions during serialization.
-* **Advanced Factory:** Implemented a `ProductFactory` that dynamically constructs complex objects based on JSON configurations and class names.
+Third-party headers included in the repo: [PicoJSON](https://github.com/kazuho/picojson) for JSON and [magic_enum](https://github.com/Neargye/magic_enum) for enum-to-string conversion (both MIT, licenses kept next to the headers).
 
-## Tech Stack & Tools
-* **Language:** Modern C++
-* **Libraries:** GoogleTest (GTest), PicoJson, MagicEnum
-* **Build System:** CMake
+## Build and run
 
-## How to Build
+Requires CMake 3.24+ and GCC 13 (the code uses C++23). GoogleTest is downloaded automatically.
+
 ```bash
-mkdir build
-cd build
-cmake ..
-cmake --build .
-ctest -V
+cmake -B build
+cmake --build build
+ctest --test-dir build --output-on-failure
+```
+
+## Context
+
+Written as a lab for the Programming Languages II course at AGH University of Krakow. The task specification and the GoogleTest suite were provided by the course; the implementation is mine. The code builds with `-Wall -Wextra -Werror` and a long list of extra warnings, and is formatted with clang-format.
